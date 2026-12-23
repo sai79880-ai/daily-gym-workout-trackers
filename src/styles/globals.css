@@ -1,0 +1,10 @@
+/* dfh-brand-fallback */
+.bg-brand{background-color:#0f172a;color:#fff}
+.bg-brand:hover{background-color:#1e293b}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen bg-slate-50 text-slate-900 antialiased;
+}
